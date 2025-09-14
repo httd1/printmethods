@@ -1,0 +1,24 @@
+{
+    "name": "httd1/printmethods",
+    "description": "Json response to Telegram Webhook",
+    "require": {
+        "php": ">=7.0"
+    },
+    "autoload": {
+        "psr-4": {
+            "PrintMethods\\": "src/"
+        }
+    },
+    "license": "Apache-2.0",
+    "minimum-stability": "stable",
+    "authors": [
+        {
+            "name": "J.M",
+            "role": "Developer",
+            "homepage": "http://t.me/httd1"
+        }
+    ],
+    "require-dev": {
+        "phpunit/phpunit": "^9.5"
+    }
+}
